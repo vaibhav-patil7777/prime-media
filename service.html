@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Service</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        /* ===============================
+   GLOBAL RESPONSIVE RESET
+================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===============================
+   SERVICE TABS CONTAINER
+================================ */
+.service-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ===============================
+   SERVICE TAB ITEM
+================================ */
+.service-tabs .col-md-2 {
+    cursor: pointer;
+    padding: 15px 12px;
+    border: 1px solid #ddd;
+    margin: 8px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    text-align: center;
+    flex: 0 0 auto;
+}
+
+.service-tabs .col-md-2:hover {
+    transform: translateY(-5px);
+}
+
+.service-tabs .col-md-2.active {
+    border-color: #0d6efd;
+    background-color: #f0f8ff;
+}
+
+/* ===============================
+   TAB ICON
+================================ */
+.service-tabs .thumb img {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 8px;
+}
+
+/* ===============================
+   SERVICE CONTENT BOX
+================================ */
+.service-content-box {
+    display: none;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.service-content-box.active {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.service-content-box .col-lg-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+
+/* ===============================
+   TICK LIST
+================================ */
+.ticks-list span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ===============================
+   RIGHT IMAGE
+================================ */
+.right-image img {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+/* ===============================
+   SMALL MOBILES (≤ 480px)
+================================ */
+@media (max-width: 480px) {
+    .service-tabs .col-md-2 {
+        width: 45%;
+        margin: 6px;
+        padding: 12px;
+    }
+
+    .service-content-box.active {
+        flex-direction: column;
+    }
+
+    .service-content-box .col-lg-6 {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .ticks-list span {
+        font-size: 14px;
+    }
+
+    .right-image img {
+        margin-top: 20px;
+    }
+}
+
+/* ===============================
+   MOBILES & TABLETS (≤ 768px)
+================================ */
+@media (max-width: 768px) {
+    .service-tabs .col-md-2 {
+        width: 30%;
+    }
+
+    .service-content-box.active {
+        flex-direction: column;
+    }
+
+    .right-image img {
+        margin-top: 20px;
+    }
+}
+
+/* ===============================
+   TABLETS & SMALL LAPTOPS (≤ 1024px)
+================================ */
+@media (max-width: 1024px) {
+    .service-tabs .col-md-2 {
+        width: 22%;
+    }
+
+    .ticks-list span {
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   LARGE DESKTOPS (≥ 1440px)
+================================ */
+@media (min-width: 1440px) {
+    .service-content-box {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ticks-list span {
+        font-size: 16px;
+    }
+}
+
+/* ===============================
+   TOUCH DEVICE FIX
+================================ */
+@media (hover: none) {
+    .service-tabs .col-md-2:hover {
+        transform: none;
+    }
+}
+
+        
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid position-relative p-0">
+        <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+            <a href="" class="navbar-brand p-0">
+                <h1 class="text-primary"><i class="fas fa-hand-holding-water me-3"></i>PRIME MediaFlow</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="service.html" class="nav-item nav-link active">Service</a>
+                    <a href="blog.html" class="nav-item nav-link">Blog</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="feature.html" class="dropdown-item">Our Projects</a>
+                            <a href="team.html" class="dropdown-item">Our Team</a>
+                            <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                <!-- Social Media Icons -->
+
+
+        </nav>
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Our Services</h4>
+                <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active text-primary">Service</li>
+                </ol>
+            </div>
+        </div>
+        <!-- Header End -->
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Service Start -->
+    <div id="services" class="container py-5">
+        <div class="text-center mb-5 wow fadeInDown">
+            <h6 class="text-primary">Our Services</h6>
+            <h2 class="fw-bold">What Our Agency <span class="text-primary">Provides</span></h2>
+        </div>
+
+        <!-- SERVICE MENU -->
+        <div class="row text-center service-tabs mb-5">
+            <div class="col-md-2 active" onclick="showService(0)">
+                <div class="thumb">
+                    <img src="img/seo-logo.png">SEO
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(1)">
+                <div class="thumb">
+                    <img src="img/smm-logo.jpg">SMM
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(2)">
+                <div class="thumb">
+                    <img src="img/smo-logo.jpg">SMO
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(3)">
+                <div class="thumb">
+                    <img src="img/sem-logo.jpg">SEM
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(4)">
+                <div class="thumb">
+                    <img src="img/ppc-logo.jpg">PPC
+                </div>
+            </div>
+        </div>
+
+        <!-- SERVICE CONTENT -->
+        <div class="service-content">
+
+            <!-- SEO -->
+            <div class="service-content-box active row align-items-center">
+                <div class="col-lg-6">
+                    <h4>SEO Services</h4>
+                    <p>Boost your website's visibility with our expert SEO strategies. We optimize your site to rank
+                        higher and attract organic traffic.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> On-Page SEO</span>
+                        <span><i class="fa fa-check"></i> Keyword Research</span>
+                        <span><i class="fa fa-check"></i> Technical Audits</span>
+                        <span><i class="fa fa-check"></i> Backlink Building</span>
+                        <span><i class="fa fa-check"></i> Content Optimization</span>
+                        <span><i class="fa fa-check"></i> Local SEO</span>
+                    </div>
+                    <p>Stay ahead with tailored SEO solutions for ongoing success.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/Comprehensive SEO Services.jpg" alt="SEO Image">
+                </div>
+            </div>
+
+            <!-- SMM -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Social Media Marketing (SMM)</h4>
+                    <p>We develop data-driven strategies to connect with your audience on platforms like Facebook,
+                        Instagram, LinkedIn, and Twitter.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Strategy Development</span>
+                        <span><i class="fa fa-check"></i> Content Creation</span>
+                        <span><i class="fa fa-check"></i> Paid Advertising</span>
+                        <span><i class="fa fa-check"></i> Community Management</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                        <span><i class="fa fa-check"></i> Influencer Marketing</span>
+                    </div>
+                    <p>From content to campaigns, we manage your social media for top brand visibility.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/smm-services.jpg" alt="SMM Image">
+                </div>
+            </div>
+
+            <!-- SMO -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>SMO Services & Optimization</h4>
+                    <p>We optimize your social media profiles to increase visibility, engagement, and brand awareness
+                        across platforms.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Profile Optimization</span>
+                        <span><i class="fa fa-check"></i> Social Media Strategy</span>
+                        <span><i class="fa fa-check"></i> Content Curation</span>
+                        <span><i class="fa fa-check"></i> Engagement Boosting</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                        <span><i class="fa fa-check"></i> Cross-Platform Integration</span>
+                    </div>
+                    <p>Our SMO services help your brand reach more people and drive engagement through optimized
+                        social media strategies.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/smo-services-image.png" alt="SMO Image">
+                </div>
+            </div>
+
+            <!-- SEM -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Search Engine Marketing (SEM)</h4>
+                    <p>Increase your brand’s visibility and drive targeted traffic with our tailored SEM services. We
+                        create data-driven ad campaigns that generate leads and maximize ROI.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Campaign Strategy & Setup</span>
+                        <span><i class="fa fa-check"></i> PPC Management</span>
+                        <span><i class="fa fa-check"></i> Keyword Targeting</span>
+                        <span><i class="fa fa-check"></i> Ad Copy Optimization</span>
+                        <span><i class="fa fa-check"></i> Performance Tracking</span>
+                        <span><i class="fa fa-check"></i> Budget Optimization</span>
+                    </div>
+                    <p>Our SEM services help your business capture more leads and grow through efficient, targeted ad
+                        campaigns on platforms like Google and Bing.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/sem-services-image.png" alt="SEM Image">
+                </div>
+            </div>
+
+            <!-- PPC -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Pay-Per-Click (PPC) Advertising</h4>
+                    <p>We run targeted campaigns on Google, Bing, and social media, optimizing your marketing spend for
+                        maximum ROI.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Keyword Strategy</span>
+                        <span><i class="fa fa-check"></i> Google & Bing Ads Management</span>
+                        <span><i class="fa fa-check"></i> Remarketing Campaigns</span>
+                        <span><i class="fa fa-check"></i> A/B Testing</span>
+                        <span><i class="fa fa-check"></i> Conversion Optimization</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                    </div>
+                    <p>Our PPC services drive immediate traffic, generating leads and boosting sales with measurable
+                        results.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/ppc-services-image.png" alt="PPC Image">
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Service End -->
+
+     <!-- feature End -->
+
+        <!-- Footer Start -->
+        <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+            <div class="container py-5">
+                <div class="row g-5 mb-5 align-items-center">
+                    <!--div class="col-lg-7">
+                        <div class="position-relative mx-auto">
+                            <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Email address to Subscribe">
+                            <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 px-4 mt-2 me-2">Subscribe</button>
+                        </div>
+                    </div-->
+                    <div class="col-lg-5">
+                        <div class="d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.facebook.com/vaibhav.patil.7777/"
+   target="_blank">
+   <i class="fab fa-facebook-f"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://wa.me/9834338698?text=I%20need%20your%20help"
+   target="_blank">
+   <i class="fab fa-whatsapp"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to= vp14541610@gmail.com&su=Need%20Help&body=Hello%20I%20need%20your%20help"
+   target="_blank">
+   <i class="fas fa-envelope"></i>
+</a>
+
+
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.instagram.com/vaibhav.patil_7777/"
+   target="_blank">
+   <i class="fab fa-instagram"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.linkedin.com/in/vaibhav-patil7777/"
+   target="_blank">
+   <i class="fab fa-linkedin-in"></i>
+</a>          </div>
+                    </div>
+                </div>
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <div class="footer-item">
+                                <h3 class="text-white mb-4"><i class="fas fa-hand-holding-water text-primary me-3"></i>PRIME MediaFlow</h3>
+                                <p class="mb-3">  PrimeMediaFlow was founded in 2023 with a clear vision: to provide exceptional services to businesses.</p>
+                            </div>
+                            <!--div class="position-relative">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Enter your email">
+                                <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">SignUp</button>
+                            </div-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">About Us</h4>
+                            <a href="why_choose.html"><i class="fas fa-angle-right me-2"></i> Why Choose Us</a>
+                            <a href="service.html"><i class="fas fa-angle-right me-2"></i> Our service</a>
+
+                            <a href="product.html"><i class="fas fa-angle-right me-2"></i> Our Products</a>
+                            <a href="team.html"><i class="fas fa-angle-right me-2"></i> Our Team</a>
+                            <a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contact us</a>
+                            <!--a href="#"><i class="fas fa-angle-right me-2"></i> Terms & Conditions</a-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Business Hours</h4>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Mon - Friday:</h6>
+                                <p class="text-white mb-0">09.00 am to 07.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Saturday:</h6>
+                                <p class="text-white mb-0">10.00 am to 05.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Vacation:</h6>
+                                <p class="text-white mb-0">All Sunday is our vacation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Contact Info</h4>
+
+                            <a href="https://www.google.com/maps/place/Salokha+Apartment,+Paud+Rd,+Gururaj+Society,+Kothrud,+Pune,+Maharashtra+411038" target="_blank">
+<i class="fa fa-map-marker-alt me-2"></i> Salokha Apartment Gururaj Society, Kothrud, Pune, Maharashtra 411038</a>
+                            <a href="tel:+91 7517357000"><i class="fas fa-phone me-2"></i> +91 7517357000</a>
+
+                            <a 
+   href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to= primeinfotechsolution0@gmail.com&su=Need%20Help&body=Hello%20I%20need%20your%20help"
+   target="_blank">
+   <i class="fas fa-envelope"></i> primeinfotechsolution0@gmail.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+        
+        
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+    <!-- JS -->
+    <script>
+        function showService(index) {
+            const tabs = document.querySelectorAll(".service-tabs .col-md-2");
+            const contents = document.querySelectorAll(".service-content-box");
+
+            tabs.forEach(t => t.classList.remove("active"));
+            contents.forEach(c => c.classList.remove("active"));
+
+            tabs[index].classList.add("active");
+            contents[index].classList.add("active");
+        }
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script>new WOW().init();</script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

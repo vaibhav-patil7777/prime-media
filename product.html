@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Acuas - Drinking Water Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.theme.default.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        /* ===============================
+   GLOBAL RESPONSIVE RESET
+================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===============================
+   PORTFOLIO / FEATURE CARD
+================================ */
+.portfolio-item {
+    background: #0b0c10;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.portfolio-item:hover {
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.7);
+    transform: scale(1.04);
+}
+
+.portfolio-item .thumb {
+    flex: 1 1 50%;
+    overflow: hidden;
+}
+
+.portfolio-item .thumb img {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+    border-radius: 15px 0 0 15px;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover .thumb img {
+    transform: scale(1.1);
+}
+
+.portfolio-item .down-content {
+    flex: 1 1 50%;
+    padding: 20px;
+    color: #fff;
+}
+
+.portfolio-item .down-content h4 {
+    font-size: 24px;
+    color: #00f0ff;
+    margin-bottom: 10px;
+}
+
+.portfolio-item .down-content span {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ===============================
+   SECTION HEADING
+================================ */
+.section-heading h6 {
+    color: #00f0ff;
+    font-weight: 700;
+}
+
+.section-heading h4 em {
+    color: #fff;
+}
+
+.section-heading .line-dec {
+    width: 60px;
+    height: 3px;
+    background: #00f0ff;
+    margin: 10px 0 20px;
+}
+
+/* ===============================
+   OWL CAROUSEL
+================================ */
+.owl-carousel .item {
+    padding: 15px;
+}
+
+.owl-nav button.owl-prev,
+.owl-nav button.owl-next {
+    position: absolute;
+    top: 40%;
+    background: #00f0ff !important;
+    color: #000 !important;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+}
+
+.owl-nav button.owl-prev {
+    left: -15px;
+}
+
+.owl-nav button.owl-next {
+    right: -15px;
+}
+
+.owl-dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.owl-dot span {
+    background: #00f0ff !important;
+}
+
+/* ===============================
+   SMALL MOBILES (≤ 480px)
+================================ */
+@media (max-width: 480px) {
+    .portfolio-item {
+        flex-direction: column;
+        transform: none !important;
+    }
+
+    .portfolio-item .thumb img {
+        min-height: 220px;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .portfolio-item .down-content {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .portfolio-item .down-content h4 {
+        font-size: 18px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 14px;
+    }
+
+    .owl-nav {
+        display: none;
+    }
+}
+
+/* ===============================
+   MOBILES & TABLETS (≤ 768px)
+================================ */
+@media (max-width: 768px) {
+    .portfolio-item {
+        flex-direction: column;
+    }
+
+    .portfolio-item .thumb img {
+        border-radius: 15px 15px 0 0;
+    }
+
+    .portfolio-item .down-content h4 {
+        font-size: 20px;
+    }
+}
+
+/* ===============================
+   TABLETS & SMALL LAPTOPS (≤ 1024px)
+================================ */
+@media (max-width: 1024px) {
+    .portfolio-item .down-content h4 {
+        font-size: 22px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   LARGE DESKTOPS (≥ 1440px)
+================================ */
+@media (min-width: 1440px) {
+    .portfolio-item {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .portfolio-item .down-content h4 {
+        font-size: 26px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 17px;
+    }
+}
+
+/* ===============================
+   TOUCH DEVICE HOVER FIX
+================================ */
+@media (hover: none) {
+    .portfolio-item:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .portfolio-item:hover .thumb img {
+        transform: none;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid position-relative p-0">
+        <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+            <a href="" class="navbar-brand p-0">
+                <h1 class="text-primary"><i class="fas fa-hand-holding-water me-3"></i>PRIME MediaFlow</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="service.html" class="nav-item nav-link">Service</a>
+                    <a href="blog.html" class="nav-item nav-link">Blog</a>
+                    <div class="nav-item dropdown active">
+                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Pages</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="feature.html" class="dropdown-item active">Our Feature</a>
+                            <a href="product.html" class="dropdown-item">Our Product</a>
+                            <a href="team.html" class="dropdown-item">Our Team</a>
+                            <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                            <a href="chat-us.html" class="dropdown-item">Chat Us</a>
+
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                
+
+
+        </nav>
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Our Features</h4>
+                <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active text-primary">Feature</li>
+                </ol>
+            </div>
+        </div>
+        <!-- Header End -->
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- feature Start -->
+    <div id="portfolio" class="our-portfolio section py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-12 text-center">
+                    <div class="section-heading wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.3s">
+                        <h6>Our Portfolio</h6>
+                        <h4>See Our Recent <em>Clients</em></h4>
+                        <div class="line-dec"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid wow fadeIn" data-wow-duration="1s" data-wow-delay="0.7s">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Naadbramha-idli.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Naadbramha Idli</h4>
+                                    <span>SEO</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Hardward-infotech-solution.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Hardward Infotech Solutions</h4>
+                                    <span>IT Services</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Servit.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Servit</h4>
+                                    <span>Marketing</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Omraj-24-associates.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Omraj 24 Associates</h4>
+                                    <span>SMM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Bend-the-trend.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Bend the Trend</h4>
+                                    <span>Marketing</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Samrt-tech-Services.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Smart Tech Services</h4>
+                                    <span>SMM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Skills-Studio.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Skills Studio</h4>
+                                    <span>Web Development</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Kaivalya-classes.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Kaivalya Classes</h4>
+                                    <span>SMM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Twinkle-twist.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Twinkle Twist</h4>
+                                    <span>Marketing</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Classis-Computer-services.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Classis Computer Services</h4>
+                                    <span>SMM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Puneri-Painter.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Puneri Painter</h4>
+                                    <span>SMM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="portfolio-item">
+                                <div class="thumb">
+                                    <img src="img/Omraj-24-associates.jpeg" alt="">
+                                </div>
+                                <div class="down-content">
+                                    <h4>Rathore Brand - Deep Sagar</h4>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- feature End -->
+
+    <!-- Footer Start -->
+        <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+            <div class="container py-5">
+                <div class="row g-5 mb-5 align-items-center">
+                    <!--div class="col-lg-7">
+                        <div class="position-relative mx-auto">
+                            <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Email address to Subscribe">
+                            <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 px-4 mt-2 me-2">Subscribe</button>
+                        </div>
+                    </div-->
+                    <div class="col-lg-5">
+                        <div class="d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-3" href=""><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-3" href=""><i class="fab fa-whatsapp"></i></a>
+
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-3" href=""><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-3" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-secondary btn-md-square rounded-circle me-0" href=""><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <div class="footer-item">
+                                <h3 class="text-white mb-4"><i class="fas fa-hand-holding-water text-primary me-3"></i>PRIME MediaFlow</h3>
+                                <p class="mb-3">  PrimeMediaFlow was founded in 2023 with a clear vision: to provide exceptional services to businesses.</p>
+                            </div>
+                            <!--div class="position-relative">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Enter your email">
+                                <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">SignUp</button>
+                            </div-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">About Us</h4>
+                            <a href="why_choose.html"><i class="fas fa-angle-right me-2"></i> Why Choose Us</a>
+                            <a href="service.html"><i class="fas fa-angle-right me-2"></i> Our service</a>
+
+                            <a href="product.html"><i class="fas fa-angle-right me-2"></i> Our Products</a>
+                            <a href="team.html"><i class="fas fa-angle-right me-2"></i> Our Team</a>
+                            <a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contact us</a>
+                            <!--a href="#"><i class="fas fa-angle-right me-2"></i> Terms & Conditions</a-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Business Hours</h4>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Mon - Friday:</h6>
+                                <p class="text-white mb-0">09.00 am to 07.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Saturday:</h6>
+                                <p class="text-white mb-0">10.00 am to 05.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Vacation:</h6>
+                                <p class="text-white mb-0">All Sunday is our vacation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Contact Info</h4>
+                            <a href="#"><i class="fa fa-map-marker-alt me-2"></i> 123 Street, New York, USA</a>
+                            <a href="mailto:info@example.com"><i class="fas fa-envelope me-2"></i> info@example.com</a>
+                            <a href="mailto:info@example.com"><i class="fas fa-envelope me-2"></i> info@example.com</a>
+                            <a href="tel:+012 345 67890"><i class="fas fa-phone me-2"></i> +012 345 67890</a>
+                            <a href="tel:+012 345 67890" class="mb-3"><i class="fas fa-print me-2"></i> +012 345 67890</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+        
+        
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

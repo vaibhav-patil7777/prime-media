@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Home</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+<!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.theme.default.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+
+
+<style>
+        /* ===============================
+   GLOBAL RESET & RESPONSIVE BASE
+================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===============================
+   SERVICE TABS
+================================ */
+.service-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.service-tabs .col-md-2 {
+    cursor: pointer;
+    padding: 15px 10px;
+    border: 1px solid #ddd;
+    margin: 8px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    text-align: center;
+    flex: 0 0 auto;
+}
+
+.service-tabs .col-md-2:hover {
+    transform: translateY(-5px);
+}
+
+.service-tabs .col-md-2.active {
+    border-color: #0d6efd;
+    background-color: #f0f8ff;
+}
+
+.service-tabs .thumb img {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 8px;
+}
+
+/* ===============================
+   SERVICE CONTENT BOX
+================================ */
+.service-content-box {
+    display: none;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.service-content-box.active {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.service-content-box .col-lg-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+
+.ticks-list span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.right-image img {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+/* ===============================
+   PRODUCT / PORTFOLIO CARD
+================================ */
+.portfolio-item {
+    background: #0b0c10;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.portfolio-item:hover {
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.7);
+    transform: scale(1.04);
+}
+
+.portfolio-item .thumb {
+    flex: 1 1 50%;
+    overflow: hidden;
+}
+
+.portfolio-item .thumb img {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+    border-radius: 15px 0 0 15px;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover .thumb img {
+    transform: scale(1.1);
+}
+
+.portfolio-item .down-content {
+    flex: 1 1 50%;
+    padding: 20px;
+    color: #fff;
+}
+
+.portfolio-item .down-content h4 {
+    font-size: 24px;
+    color: #00f0ff;
+    margin-bottom: 10px;
+}
+
+.portfolio-item .down-content span {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ===============================
+   SECTION HEADING
+================================ */
+.section-heading h6 {
+    color: #00f0ff;
+    font-weight: 700;
+}
+
+.section-heading h4 em {
+    color: #fff;
+}
+
+.section-heading .line-dec {
+    width: 60px;
+    height: 3px;
+    background: #00f0ff;
+    margin: 10px 0 20px;
+}
+
+/* ===============================
+   OWL CAROUSEL
+================================ */
+.owl-carousel .item {
+    padding: 15px;
+}
+
+.owl-nav button.owl-prev,
+.owl-nav button.owl-next {
+    position: absolute;
+    top: 40%;
+    background: #00f0ff !important;
+    color: #000 !important;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+}
+
+.owl-nav button.owl-prev {
+    left: -15px;
+}
+
+.owl-nav button.owl-next {
+    right: -15px;
+}
+
+.owl-dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.owl-dot span {
+    background: #00f0ff !important;
+}
+
+/* ===============================
+   SMALL MOBILES (≤ 480px)
+================================ */
+@media (max-width: 480px) {
+    .service-tabs .col-md-2 {
+        width: 45%;
+        margin: 6px;
+        padding: 12px;
+    }
+
+    .service-content-box.active {
+        flex-direction: column;
+    }
+
+    .portfolio-item {
+        flex-direction: column;
+        transform: none !important;
+    }
+
+    .portfolio-item .thumb img {
+        min-height: 220px;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .portfolio-item .down-content {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .portfolio-item .down-content h4 {
+        font-size: 18px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 14px;
+    }
+
+    .owl-nav {
+        display: none;
+    }
+}
+
+/* ===============================
+   MOBILES & TABLETS (≤ 768px)
+================================ */
+@media (max-width: 768px) {
+    .service-tabs .col-md-2 {
+        width: 30%;
+    }
+
+    .service-content-box.active {
+        flex-direction: column;
+    }
+
+    .portfolio-item {
+        flex-direction: column;
+    }
+
+    .portfolio-item .thumb img {
+        border-radius: 15px 15px 0 0;
+    }
+}
+
+/* ===============================
+   TABLETS & SMALL LAPTOPS (≤ 1024px)
+================================ */
+@media (max-width: 1024px) {
+    .portfolio-item .down-content h4 {
+        font-size: 22px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 15px;
+    }
+}
+
+/* ===============================
+   LARGE DESKTOPS (≥ 1440px)
+================================ */
+@media (min-width: 1440px) {
+    .portfolio-item {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .portfolio-item .down-content h4 {
+        font-size: 26px;
+    }
+
+    .portfolio-item .down-content span {
+        font-size: 17px;
+    }
+}
+
+/* ===============================
+   TOUCH DEVICE FIX
+================================ */
+@media (hover: none) {
+    .portfolio-item:hover,
+    .service-tabs .col-md-2:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}
+</style>
+    </head>
+
+    <body>
+
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-fluid position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <h1 class="text-primary"><i class="fas fa-hand-holding-water me-3"></i>PRIME MediaFlow</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="service.html" class="nav-item nav-link">Service</a>
+                        <a href="blog.html" class="nav-item nav-link">Blog</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="feature.html" class="dropdown-item">Our Projects</a>
+                                <a href="team.html" class="dropdown-item">Our Team</a>
+                                <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                   
+            </nav>
+
+            <!-- Carousel Start -->
+            <div class="carousel-header">
+                <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active"></li>
+                        <li data-bs-target="#carouselId" data-bs-slide-to="1"></li>
+                        <li data-bs-target="#carouselId" data-bs-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner" role="listbox">
+                        <div class="carousel-item active">
+                            <img src="img/carousel-1.jpg" class="img-fluid w-100" alt="Image">
+                            <div class="carousel-caption-1">
+                                <div class="carousel-caption-1-content" style="max-width: 900px;">
+                                    <h4 class="text-white text-uppercase fw-bold mb-4 fadeInLeft animated" data-animation="fadeInLeft" data-delay="1s" style="animation-delay: 1s;" style="letter-spacing: 3px;">Welcome To PrimeMediaFlow</h4>
+                                    <h1 class="display-2 text-capitalize text-white mb-4 fadeInLeft animated" data-animation="fadeInLeft" data-delay="1.3s" style="animation-delay: 1.3s;"> We Boost Your Website Traffic </h1>
+                                    <p class="mb-5 fs-5 text-white fadeInLeft animated" data-animation="fadeInLeft" data-delay="1.5s" style="animation-delay: 1.5s;">At PrimeMediaFlow, we're dedicated to helping your business grow by expertly managing your presence across multiple digital platforms. We specialize in creating and enhancing your brand's footprint on social media, ensuring that your business not only thrives online but stands out in the crowded digital marketplace. Let us take your online presence to the next level.
+
+                                    </p>
+                                    <div class="carousel-caption-1-content-btn fadeInLeft animated" data-animation="fadeInLeft" data-delay="1.7s" style="animation-delay: 1.7s;">
+                                        <a class="btn btn-primary rounded-pill flex-shrink-0 py-3 px-5 me-2" href="contact.html">Inquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/carousel-2.jpg" class="img-fluid w-100" alt="Image">
+                            <div class="carousel-caption-2">
+                                <div class="carousel-caption-2-content" style="max-width: 900px;">
+                                    <h4 class="text-white text-uppercase fw-bold mb-4 fadeInRight animated" data-animation="fadeInRight" data-delay="1s" style="animation-delay: 1s;" style="letter-spacing: 3px;">Welcome To PrimeMediaFlow</h4>
+                                    <h1 class="display-2 text-capitalize text-white mb-4 fadeInRight animated" data-animation="fadeInRight" data-delay="1.3s" style="animation-delay: 1.3s;">We Boost Your Website Traffic</h1>
+                                    <p class="mb-5 fs-5 text-white fadeInRight animated" data-animation="fadeInRight" data-delay="1.5s" style="animation-delay: 1.5s;">At PrimeMediaFlow, we're dedicated to helping your business grow by expertly managing your presence across multiple digital platforms. We specialize in creating and enhancing your brand's footprint on social media, ensuring that your business not only thrives online but stands out in the crowded digital marketplace. Let us take your online presence to the next level.
+                                    </p>
+                                    <div class="carousel-caption-2-content-btn fadeInRight animated" data-animation="fadeInRight" data-delay="1.7s" style="animation-delay: 1.7s;">
+                                        <a class="btn btn-primary rounded-pill flex-shrink-0 py-3 px-5 me-2" href="contact.html">Inquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon btn btn-primary fadeInLeft animated" aria-hidden="true" data-animation="fadeInLeft" data-delay="1.1s" style="animation-delay: 1.3s;"> <i class="fa fa-angle-left fa-3x"></i></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                        <span class="carousel-control-next-icon btn btn-primary fadeInRight animated" aria-hidden="true" data-animation="fadeInLeft" data-delay="1.1s" style="animation-delay: 1.3s;"><i class="fa fa-angle-right fa-3x"></i></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Carousel End -->
+        </div>
+        <!-- Navbar & Hero End -->
+
+        <!-- Modal Search Start -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h4 class="modal-title mb-0" id="exampleModalLabel">Search by keyword</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center">
+                        <div class="input-group w-75 mx-auto d-flex">
+                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                            <span id="search-icon-1" class="input-group-text btn border p-3"><i class="fa fa-search text-white"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- About Start -->
+        <div class="container-fluid about py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
+                        <div class="about-img rounded h-100">
+                            <img src="img/About-Us.jpg" class="img-fluid rounded h-100 w-100" style="object-fit: cover;" alt="">
+                            <!--div class="about-exp"><span>20 Years Experiance</span></div-->
+                        </div>
+                    </div>
+                    <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.2s">
+                        <div class="about-item">
+                            <h4 class="text-primary text-uppercase">About PrimeMediaFlow</h4>
+                            <h1 class="display-3 mb-3">We Deliver The Quality Products.</h1>
+                            <p class="mb-4">PrimeMediaFlow was founded in 2023 with a clear vision: to provide exceptional services to businesses. We recognized an opportunity to support and empower entrepreneurs, helping them navigate the digital landscape and grow their brands. Our journey began with a commitment to revolutionize the way businesses in India connect with their audiences, and this passion has shaped who we are today. By consistently delivering results and fostering growth, we've established ourselves as a trusted partner in the digital marketing space.</p>
+               
+                            
+                            <div class="bg-light rounded p-4 mb-4">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="pe-4">
+                                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;"><i class="fas fa-smile-beam text-white fa-2x"></i></div>
+                                            </div>
+                                            <div class="">
+                                                <a href="#" class="h4 d-inline-block mb-3">Satisfied Customer</a>
+                                                <p class="mb-0">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas provident maiores quisquam.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-light rounded p-4 mb-4">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="pe-4">
+                                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;"><i class="fas fa-industry text-white fa-2x"></i></div>
+                                            </div>
+                                            <div class="">
+                                                <a href="#" class="h4 d-inline-block mb-3">Standard Product</a>
+                                                <p class="mb-0">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas provident maiores quisquam.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="why_choose.html" class="btn btn-secondary rounded-pill py-3 px-5">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+<!-- About Start -->
+        <div class="container-fluid about py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
+                        <div class="about-img rounded h-100">
+                            <img src="img/Why-Us.jpg" class="img-fluid rounded h-100 w-100" style="object-fit: cover;" alt="">
+                            <!--div class="about-exp"><span>20 Years Experiance</span></div-->
+                        </div>
+                    </div>
+                    <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.2s">
+                        <div class="about-item">
+                            <h4 class="text-primary text-uppercase">Why Choose us...!</h4>
+                            <h1 class="display-3 mb-3"> Expertise Across platforms</h1>
+                            <p class="mb-4">Our team has extensive experience in managing and optimizing social media and digital marketing strategies across all major platforms. We understand that every business is unique, which is why we create customized strategies to meet your specific goals and target audience. We focus on delivering measurable results that contribute to your business's growth and success. From content creation to platform management, we handle every aspect of your digital presence, allowing you to focus on what you do best.</p>
+
+                            <div class="bg-light rounded p-4 mb-4">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="pe-4">
+                                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;"><i class="fas fa-smile-beam text-white fa-2x"></i></div>
+                                            </div>
+                                            <div class="">
+                                                <a href="#" class="h4 d-inline-block mb-3">Satisfied Customer</a>
+                                                <p class="mb-0">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas provident maiores quisquam.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-light rounded p-4 mb-4">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="pe-4">
+                                                <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;"><i class="fas fa-industry text-white fa-2x"></i></div>
+                                            </div>
+                                            <div class="">
+                                                <a href="#" class="h4 d-inline-block mb-3">Standard Product</a>
+                                                <p class="mb-0">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas provident maiores quisquam.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary rounded-pill py-3 px-5">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About-why End -->
+
+       
+
+
+       
+
+       <!-- Service Start -->
+    <div id="services" class="container py-5">
+        <div class="text-center mb-5 wow fadeInDown">
+            <h6 class="text-primary">Our Services</h6>
+            <h2 class="fw-bold">What Our Agency <span class="text-primary">Provides</span></h2>
+        </div>
+
+        <!-- SERVICE MENU -->
+        <div class="row text-center service-tabs mb-5">
+            <div class="col-md-2 active" onclick="showService(0)">
+                <div class="thumb">
+                    <img src="img/seo-logo.png">SEO
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(1)">
+                <div class="thumb">
+                    <img src="img/smm-logo.jpg">SMM
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(2)">
+                <div class="thumb">
+                    <img src="img/smo-logo.jpg">SMO
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(3)">
+                <div class="thumb">
+                    <img src="img/sem-logo.jpg">SEM
+                </div>
+            </div>
+            <div class="col-md-2" onclick="showService(4)">
+                <div class="thumb">
+                    <img src="img/ppc-logo.jpg">PPC
+                </div>
+            </div>
+        </div>
+
+        <!-- SERVICE CONTENT -->
+        <div class="service-content">
+
+            <!-- SEO -->
+            <div class="service-content-box active row align-items-center">
+                <div class="col-lg-6">
+                    <h4>SEO Services</h4>
+                    <p>Boost your website's visibility with our expert SEO strategies. We optimize your site to rank
+                        higher and attract organic traffic.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> On-Page SEO</span>
+                        <span><i class="fa fa-check"></i> Keyword Research</span>
+                        <span><i class="fa fa-check"></i> Technical Audits</span>
+                        <span><i class="fa fa-check"></i> Backlink Building</span>
+                        <span><i class="fa fa-check"></i> Content Optimization</span>
+                        <span><i class="fa fa-check"></i> Local SEO</span>
+                    </div>
+                    <p>Stay ahead with tailored SEO solutions for ongoing success.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/Comprehensive SEO Services.jpg" alt="SEO Image">
+                </div>
+            </div>
+
+            <!-- SMM -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Social Media Marketing (SMM)</h4>
+                    <p>We develop data-driven strategies to connect with your audience on platforms like Facebook,
+                        Instagram, LinkedIn, and Twitter.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Strategy Development</span>
+                        <span><i class="fa fa-check"></i> Content Creation</span>
+                        <span><i class="fa fa-check"></i> Paid Advertising</span>
+                        <span><i class="fa fa-check"></i> Community Management</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                        <span><i class="fa fa-check"></i> Influencer Marketing</span>
+                    </div>
+                    <p>From content to campaigns, we manage your social media for top brand visibility.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/smm-services.jpg" alt="SMM Image">
+                </div>
+            </div>
+
+            <!-- SMO -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>SMO Services & Optimization</h4>
+                    <p>We optimize your social media profiles to increase visibility, engagement, and brand awareness
+                        across platforms.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Profile Optimization</span>
+                        <span><i class="fa fa-check"></i> Social Media Strategy</span>
+                        <span><i class="fa fa-check"></i> Content Curation</span>
+                        <span><i class="fa fa-check"></i> Engagement Boosting</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                        <span><i class="fa fa-check"></i> Cross-Platform Integration</span>
+                    </div>
+                    <p>Our SMO services help your brand reach more people and drive engagement through optimized
+                        social media strategies.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/smo-services-image.png" alt="SMO Image">
+                </div>
+            </div>
+
+            <!-- SEM -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Search Engine Marketing (SEM)</h4>
+                    <p>Increase your brand’s visibility and drive targeted traffic with our tailored SEM services. We
+                        create data-driven ad campaigns that generate leads and maximize ROI.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Campaign Strategy & Setup</span>
+                        <span><i class="fa fa-check"></i> PPC Management</span>
+                        <span><i class="fa fa-check"></i> Keyword Targeting</span>
+                        <span><i class="fa fa-check"></i> Ad Copy Optimization</span>
+                        <span><i class="fa fa-check"></i> Performance Tracking</span>
+                        <span><i class="fa fa-check"></i> Budget Optimization</span>
+                    </div>
+                    <p>Our SEM services help your business capture more leads and grow through efficient, targeted ad
+                        campaigns on platforms like Google and Bing.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/sem-services-image.png" alt="SEM Image">
+                </div>
+            </div>
+
+            <!-- PPC -->
+            <div class="service-content-box row align-items-center">
+                <div class="col-lg-6">
+                    <h4>Pay-Per-Click (PPC) Advertising</h4>
+                    <p>We run targeted campaigns on Google, Bing, and social media, optimizing your marketing spend for
+                        maximum ROI.</p>
+                    <div class="ticks-list">
+                        <span><i class="fa fa-check"></i> Keyword Strategy</span>
+                        <span><i class="fa fa-check"></i> Google & Bing Ads Management</span>
+                        <span><i class="fa fa-check"></i> Remarketing Campaigns</span>
+                        <span><i class="fa fa-check"></i> A/B Testing</span>
+                        <span><i class="fa fa-check"></i> Conversion Optimization</span>
+                        <span><i class="fa fa-check"></i> Analytics & Reporting</span>
+                    </div>
+                    <p>Our PPC services drive immediate traffic, generating leads and boosting sales with measurable
+                        results.</p>
+                </div>
+                <div class="col-lg-6 right-image">
+                    <img src="img/ppc-services-image.png" alt="PPC Image">
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+
+       
+
+        <!-- Team Start -->
+        <div class="container-fluid team py-5">
+            <div class="container py-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="max-width: 800px;">
+                    <h4 class="text-uppercase text-primary">Our Team</h4>
+                    <h1 class="display-3 text-capitalize mb-3">Meet our Team</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/Technical Head.jpeg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-md-square rounded-circle me-3" href=""><i class="fab fa-whatsapp"></i></a>
+
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Pratikraj Pawar</h4>
+                                    <p class="mb-0">Technical Head IIT Guwahati</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/lalit.jpeg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Lalit Badgujar</h4>
+                                    <p class="mb-0">Social Media Specialist</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/priyanka.jpeg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Priyanka Khandagale</h4>
+                                    <p class="mb-0"> Web Development Head</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/Shivratna.jpg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Shivratna Dhoble</h4>
+                                    <p class="mb-0">Jr.Web Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/Mayank.jpeg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Mayank Pamnani</h4>
+                                    <p class="mb-0">Facebook ADS Specialist</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="team-item p-4">
+                            <div class="team-inner rounded">
+                                <div class="team-img">
+                                    <img src="img/Prithviraj.jpg" class="img-fluid rounded-top w-100" alt="Image">
+                                    <div class="team-share">
+                                        <a class="btn btn-secondary btn-md-square rounded-pill text-white mx-1" href=""><i class="fas fa-share-alt"></i></a>
+                                    </div>
+                                    <div class="team-icon rounded-pill py-2 px-2">
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-twitter"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                                        <a class="btn btn-secondary btn-sm-square rounded-pill me-1" href=""><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="bg-light rounded-bottom text-center py-4">
+                                    <h4 class="mb-3">Prithviraj Hake</h4>
+                                    <p class="mb-0">Facebook ADS Specialist</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+        <!-- Testimonial Start -->
+        <div class="container-fluid testimonial pb-5">
+            <div class="container pb-5">
+                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="max-width: 800px;">
+                    <h4 class="text-uppercase text-primary">Testimonials</h4>
+                    <h1 class="display-3 text-capitalize mb-3">Our clients reviews.</h1>
+                </div>
+                <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="testimonial-item text-center p-4">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt pariatur officiis quis molestias, sit iure sunt voluptatibus accusantium laboriosam dolore.
+                        </p>
+                        <div class="d-flex justify-content-center mb-4">
+                            <img src="img/testimonial-1.jpg" class="img-fluid border border-4 border-primary" style="width: 100px; height: 100px; border-radius: 50px;" alt="">
+                        </div>
+                        <div class="d-block">
+                            <h4 class="text-dark">Client Name</h4>
+                            <p class="m-0 pb-3">Profession</p>
+                            <div class="d-flex justify-content-center text-secondary">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item text-center p-4">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt pariatur officiis quis molestias, sit iure sunt voluptatibus accusantium laboriosam dolore.
+                        </p>
+                        <div class="d-flex justify-content-center mb-4">
+                            <img src="img/testimonial-2.jpg" class="img-fluid border border-4 border-primary" style="width: 100px; height: 100px; border-radius: 50px;" alt="">
+                        </div>
+                        <div class="d-block">
+                            <h4 class="text-dark">Client Name</h4>
+                            <p class="m-0 pb-3">Profession</p>
+                            <div class="d-flex justify-content-center text-secondary">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item text-center p-4">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt pariatur officiis quis molestias, sit iure sunt voluptatibus accusantium laboriosam dolore.
+                        </p>
+                        <div class="d-flex justify-content-center mb-4">
+                            <img src="img/testimonial-3.jpg" class="img-fluid border border-4 border-primary" style="width: 100px; height: 100px; border-radius: 50px;" alt="">
+                        </div>
+                        <div class="d-block">
+                            <h4 class="text-dark">Client Name</h4>
+                            <p class="m-0 pb-3">Profession</p>
+                            <div class="d-flex justify-content-center text-secondary">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item text-center p-4">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt pariatur officiis quis molestias, sit iure sunt voluptatibus accusantium laboriosam dolore.
+                        </p>
+                        <div class="d-flex justify-content-center mb-4">
+                            <img src="img/testimonial-3.jpg" class="img-fluid border border-4 border-primary" style="width: 100px; height: 100px; border-radius: 50px;" alt="">
+                        </div>
+                        <div class="d-block">
+                            <h4 class="text-dark">Client Name</h4>
+                            <p class="m-0 pb-3">Profession</p>
+                            <div class="d-flex justify-content-center text-secondary">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+<!-- Footer Start -->
+        <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+            <div class="container py-5">
+                <div class="row g-5 mb-5 align-items-center">
+                    <!--div class="col-lg-7">
+                        <div class="position-relative mx-auto">
+                            <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Email address to Subscribe">
+                            <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 px-4 mt-2 me-2">Subscribe</button>
+                        </div>
+                    </div-->
+                    <div class="col-lg-5">
+                        <div class="d-flex align-items-center justify-content-center justify-content-lg-end">
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.facebook.com/vaibhav.patil.7777/"
+   target="_blank">
+   <i class="fab fa-facebook-f"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://wa.me/9834338698?text=I%20need%20your%20help"
+   target="_blank">
+   <i class="fab fa-whatsapp"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to= vp14541610@gmail.com&su=Need%20Help&body=Hello%20I%20need%20your%20help"
+   target="_blank">
+   <i class="fas fa-envelope"></i>
+</a>
+
+
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.instagram.com/vaibhav.patil_7777/"
+   target="_blank">
+   <i class="fab fa-instagram"></i>
+</a>
+<a class="btn btn-secondary btn-md-square rounded-circle me-3"
+   href="https://www.linkedin.com/in/vaibhav-patil7777/"
+   target="_blank">
+   <i class="fab fa-linkedin-in"></i>
+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <div class="footer-item">
+                                <h3 class="text-white mb-4"><i class="fas fa-hand-holding-water text-primary me-3"></i>PRIME MediaFlow</h3>
+                                <p class="mb-3">  PrimeMediaFlow was founded in 2023 with a clear vision: to provide exceptional services to businesses.</p>
+                            </div>
+                            <!--div class="position-relative">
+                                <input class="form-control rounded-pill w-100 py-3 ps-4 pe-5" type="text" placeholder="Enter your email">
+                                <button type="button" class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">SignUp</button>
+                            </div-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">About Us</h4>
+                            <a href="why_choose.html"><i class="fas fa-angle-right me-2"></i> Why Choose Us</a>
+                            <a href="service.html"><i class="fas fa-angle-right me-2"></i> Our service</a>
+
+                            <a href="product.html"><i class="fas fa-angle-right me-2"></i> Our Products</a>
+                            <a href="team.html"><i class="fas fa-angle-right me-2"></i> Our Team</a>
+                            <a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contact us</a>
+                            <!--a href="#"><i class="fas fa-angle-right me-2"></i> Terms & Conditions</a-->
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Business Hours</h4>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Mon - Friday:</h6>
+                                <p class="text-white mb-0">09.00 am to 07.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Saturday:</h6>
+                                <p class="text-white mb-0">10.00 am to 05.00 pm</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6 class="text-muted mb-0">Vacation:</h6>
+                                <p class="text-white mb-0">All Sunday is our vacation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="text-white mb-4">Contact Info</h4>
+
+                            <a href="https://www.google.com/maps/place/Salokha+Apartment,+Paud+Rd,+Gururaj+Society,+Kothrud,+Pune,+Maharashtra+411038" target="_blank">
+<i class="fa fa-map-marker-alt me-2"></i> Salokha Apartment Gururaj Society, Kothrud, Pune, Maharashtra 411038</a>
+                            <a href="tel:+91 7517357000"><i class="fas fa-phone me-2"></i> +91 7517357000</a>
+
+                            <a 
+   href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to= primeinfotechsolution0@gmail.com&su=Need%20Help&body=Hello%20I%20need%20your%20help"
+   target="_blank">
+   <i class="fas fa-envelope"></i> primeinfotechsolution0@gmail.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+        
+        
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+<script>
+        function showService(index) {
+            const tabs = document.querySelectorAll(".service-tabs .col-md-2");
+            const contents = document.querySelectorAll(".service-content-box");
+
+            tabs.forEach(t => t.classList.remove("active"));
+            contents.forEach(c => c.classList.remove("active"));
+
+            tabs[index].classList.add("active");
+            contents[index].classList.add("active");
+        }
+
+
+
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    </body>
+
+</html>
